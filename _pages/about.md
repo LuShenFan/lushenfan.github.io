@@ -52,6 +52,6 @@ My research interests lie at the intersection of **computational neuroscience**,
 
 ### Academic Conferences
 * **2026 IEEE International Conference on Memristive Computing and Applications (ICMCA)**, Nanjing, China *(Nov. 2026)*<br>
-  Contributed Paper & Conference Participant
+  **Accepted Paper,Oral Presentation**: *"A Delayed CPG Network Based on VO2 Memristors for Robot Motion Control"*
 * **The 9th National Conference on Chaos and Nonlinear Circuits** (Circuits and Systems Society, Chinese Institute of Electronics), Dalian, China *(Apr. 2026)*<br>
   **Oral Presentation** (Abstract Published)
